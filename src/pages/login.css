@@ -1,7 +1,4 @@
 /* full-screen background to make its correct sizing */
-body {
-    background: red !important;
-}
 
 .login-page {
     position: fixed;
