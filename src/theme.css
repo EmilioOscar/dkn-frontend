@@ -1,0 +1,123 @@
+/* DKN theme */
+:root {
+    --dkn-bg: #f1f5f9;
+    --dkn-card: #ffffff;
+    --dkn-border: #e6eaf2;
+    --dkn-text: #0f172a;
+    --dkn-muted: #64748b;
+
+    --dkn-primary: #2563eb;
+    /* blue */
+    --dkn-accent: #7c3aed;
+    /* violet */
+    --dkn-success: #16a34a;
+    /* green */
+    --dkn-warning: #f59e0b;
+    /* amber */
+    --dkn-danger: #ef4444;
+    /* red */
+}
+
+/* Background  typography */
+body {
+    background: var(--dkn-bg);
+    color: var(--dkn-text);
+}
+
+.text-muted {
+    color: var(--dkn-muted) !important;
+}
+
+/* Make containers design */
+.container,
+.container-lg {
+    max-width: 1150px;
+}
+
+/* Cards: */
+.card {
+    background: var(--dkn-card);
+    border: 1px solid var(--dkn-border);
+    border-radius: 16px;
+}
+
+.card.shadow-sm {
+    box-shadow: 0 10px 25px rgba(15, 23, 42, 0.06) !important;
+}
+
+/* Buttons: radius */
+.btn {
+    border-radius: 12px;
+}
+
+/* Navbar: gradient subtle border */
+.navbar {
+    background: linear-gradient(90deg, #0b1220 0%, #0f172a 45%, #111827 100%) !important;
+    border-bottom: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.navbar .nav-link {
+    opacity: 0.9;
+}
+
+.navbar .nav-link.active {
+    opacity: 1;
+    font-weight: 600;
+    position: relative;
+}
+
+.navbar .nav-link.active::after {
+    content: "";
+    position: absolute;
+    left: 12px;
+    right: 12px;
+    bottom: 6px;
+    height: 2px;
+    border-radius: 2px;
+    background: var(--dkn-primary);
+}
+
+/* Tables: cleaner */
+.table {
+    --bs-table-bg: transparent;
+}
+
+.table thead th {
+    color: var(--dkn-muted);
+    font-weight: 600;
+    border-bottom: 1px solid var(--dkn-border);
+}
+
+.table td,
+.table th {
+    border-color: var(--dkn-border);
+}
+
+/* Badges: */
+.badge {
+    border-radius: 999px;
+    padding: 0.45rem 0.6rem;
+}
+
+/* Page headings */
+h1.h3 {
+    letter-spacing: -0.02em;
+}
+
+/* Inputs: softer */
+.form-control,
+.form-select {
+    border-radius: 12px;
+    border-color: var(--dkn-border);
+}
+
+.form-control:focus,
+.form-select:focus {
+    border-color: rgba(37, 99, 235, 0.4);
+    box-shadow: 0 0 0 0.25rem rgba(37, 99, 235, 0.12);
+}
+
+/* Footer */
+footer {
+    background: transparent;
+}

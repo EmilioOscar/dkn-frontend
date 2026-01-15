@@ -1,0 +1,82 @@
+/* full-screen background to make its correct sizing */
+.login-page {
+    position: fixed;
+    inset: 0;
+    width: 100vw;
+    height: 100vh;
+
+    padding-top: 0px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    /* IMPORTANT */
+
+    background:
+        radial-gradient(circle at center,
+            rgba(56, 189, 248, 0.25) 0%,
+            rgba(56, 189, 248, 0.15) 25%,
+            transparent 60%),
+        linear-gradient(180deg,
+            #07142b 0%,
+            #0b2a6a 55%,
+            #0a2f7a 100%);
+
+}
+
+/* login card styling */
+.login-card {
+    background: #fdfefe;
+    border-radius: 14px;
+    box-shadow:
+        0 20px 40px rgba(0, 0, 0, 0.25);
+}
+
+
+/*inputs and card forms customisation */
+.login-card .form-control {
+    border-radius: 10px;
+    border: 1px solid #e5e7eb;
+}
+
+.login-card .form-control:focus {
+    border-color: #144fcf;
+    box-shadow: 0 0 0 0.15rem rgba(11, 39, 100, 0.25);
+}
+
+/* button customisation */
+.login-card .btn {
+    border-radius: 12px;
+    padding: 12px 14px;
+    font-weight: 600;
+}
+
+.login-card .btn-dark {
+    background: linear-gradient(135deg, #0b2a6a, #144fcf);
+    border: none;
+}
+
+.login-card .btn-dark:hover {
+    background: linear-gradient(135deg, #0a255f, #0c2e77);
+}
+
+
+/* makes the text readable */
+.login-page .text-muted {
+    color: rgb(0, 0, 0) !important;
+}
+
+/* logo design */
+.logo-circle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 800;
+    letter-spacing: 1px;
+    color: #fff;
+    background: linear-gradient(135deg, #0b2a6a, #1d4ed8);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, .25);
+}
